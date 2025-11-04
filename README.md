@@ -4,6 +4,10 @@ A [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server for Ai
 
 This provides access to the Aiven for PostgreSQL, Kafka, ClickHouse, Valkey and OpenSearch services running in Aiven and the wider Aiven ecosystem of native connectors. Enabling LLMs to build full stack solutions for all use-cases.
 
+<a href="https://glama.ai/mcp/servers/@ZatesloFL/mcp-aiven">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ZatesloFL/mcp-aiven/badge" alt="Aiven Server MCP server" />
+</a>
+
 ## Features
 
 ### Tools
